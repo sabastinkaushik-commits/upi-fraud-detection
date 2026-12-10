@@ -1,0 +1,4 @@
+raw_feature,transformed_feature,raw_skewness,transformed_skewness,raw_kurtosis,transformed_kurtosis
+Transaction_Amount,Log_Transaction_Amount,6.2636,1.1669,45.4771,2.3007
+Distance_From_Previous_Transaction,Log_Distance_From_Prev,3.5177,2.0368,11.746,3.7577
+Last_Transaction_Gap,Log_Last_Txn_Gap,1.843,-1.881,5.5337,5.5767

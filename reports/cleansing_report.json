@@ -1,0 +1,24 @@
+{
+  "raw_dataset_audit": {
+    "initial_rows": 50000,
+    "final_rows": 50000,
+    "exact_duplicates_removed": 0,
+    "duplicate_ids_removed": 0,
+    "missing_cells_before_imputation": 0,
+    "raw_missing_cells_detected": 0,
+    "format_standardizations": 0,
+    "invalid_negative_values_nulled": 0
+  },
+  "dirty_stress_test_audit": {
+    "initial_rows": 205,
+    "final_rows": 200,
+    "exact_duplicates_removed": 0,
+    "duplicate_ids_removed": 5,
+    "missing_cells_before_imputation": 4,
+    "raw_missing_cells_detected": 2,
+    "format_standardizations": 2,
+    "invalid_negative_values_nulled": 1,
+    "post_imputation_nulls": 0
+  },
+  "outlier_policy_summary": "Outliers are intentionally NOT dropped or blindly clipped because extreme amounts, distances, and velocities are primary fraud indicators; instead, log1p and RobustScaler are applied."
+}

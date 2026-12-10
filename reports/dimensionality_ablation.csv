@@ -1,0 +1,4 @@
+feature_set,n_dimensions,test_pr_auc,test_roc_auc,test_f1
+All Features (41),41,0.9745,0.9994,0.9097
+Selected Top-20 Non-Redundant (MI + Corr Pruned),20,0.9755,0.9993,0.8657
+PCA 95% Variance (27 PCs),27,0.9654,0.9993,0.9016

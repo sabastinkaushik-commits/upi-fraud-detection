@@ -1,0 +1,204 @@
+{
+  "best_model": "CatBoost",
+  "best_threshold": 0.631,
+  "train_rows": 40000,
+  "val_rows": 10000,
+  "test_rows": 15000,
+  "n_model_features": 41,
+  "models": {
+    "LightGBM": {
+      "val_5pct": {
+        "roc_auc": 0.9999,
+        "pr_auc": 0.999,
+        "f1": 0.9854,
+        "f2": 0.9895,
+        "precision": 0.9788,
+        "recall": 0.9922,
+        "threshold": 0.2677,
+        "confusion_matrix": [
+          [
+            9478,
+            11
+          ],
+          [
+            4,
+            507
+          ]
+        ]
+      },
+      "test_1pct": {
+        "roc_auc": 0.9995,
+        "pr_auc": 0.9734,
+        "f1": 0.88,
+        "f2": 0.9226,
+        "precision": 0.8171,
+        "recall": 0.9533,
+        "threshold": 0.2677,
+        "confusion_matrix": [
+          [
+            14818,
+            32
+          ],
+          [
+            7,
+            143
+          ]
+        ]
+      }
+    },
+    "XGBoost": {
+      "val_5pct": {
+        "roc_auc": 1.0,
+        "pr_auc": 0.9995,
+        "f1": 0.9892,
+        "f2": 0.9898,
+        "precision": 0.9883,
+        "recall": 0.9902,
+        "threshold": 0.4309,
+        "confusion_matrix": [
+          [
+            9483,
+            6
+          ],
+          [
+            5,
+            506
+          ]
+        ]
+      },
+      "test_1pct": {
+        "roc_auc": 0.9995,
+        "pr_auc": 0.977,
+        "f1": 0.9091,
+        "f2": 0.9428,
+        "precision": 0.858,
+        "recall": 0.9667,
+        "threshold": 0.4309,
+        "confusion_matrix": [
+          [
+            14826,
+            24
+          ],
+          [
+            5,
+            145
+          ]
+        ]
+      }
+    },
+    "CatBoost": {
+      "val_5pct": {
+        "roc_auc": 1.0,
+        "pr_auc": 0.9994,
+        "f1": 0.9893,
+        "f2": 0.9934,
+        "precision": 0.9826,
+        "recall": 0.9961,
+        "threshold": 0.631,
+        "confusion_matrix": [
+          [
+            9480,
+            9
+          ],
+          [
+            2,
+            509
+          ]
+        ]
+      },
+      "test_1pct": {
+        "roc_auc": 0.9996,
+        "pr_auc": 0.9786,
+        "f1": 0.8944,
+        "f2": 0.9326,
+        "precision": 0.8372,
+        "recall": 0.96,
+        "threshold": 0.631,
+        "confusion_matrix": [
+          [
+            14822,
+            28
+          ],
+          [
+            6,
+            144
+          ]
+        ]
+      }
+    }
+  },
+  "scenario_recall_on_1pct_test": {
+    "Account_Takeover": {
+      "count": 45,
+      "detected": 45,
+      "recall": 1.0
+    },
+    "Phishing_Impersonation": {
+      "count": 29,
+      "detected": 29,
+      "recall": 1.0
+    },
+    "Rapid_Drain": {
+      "count": 38,
+      "detected": 38,
+      "recall": 1.0
+    },
+    "Suspicious_Beneficiary": {
+      "count": 38,
+      "detected": 32,
+      "recall": 0.8421
+    }
+  },
+  "top_10_shap_features": [
+    {
+      "feature": "New_Beneficiary_Amount_Risk",
+      "mean_abs_shap": 3.754536047428862,
+      "feature_group": "Time-Derived"
+    },
+    {
+      "feature": "Transaction_Amount",
+      "mean_abs_shap": 1.8486855036785428,
+      "feature_group": "Raw"
+    },
+    {
+      "feature": "Security_Risk_Score",
+      "mean_abs_shap": 1.5510195796879689,
+      "feature_group": "Time-Derived"
+    },
+    {
+      "feature": "Log_Transaction_Amount",
+      "mean_abs_shap": 0.9740361694279868,
+      "feature_group": "Time-Derived"
+    },
+    {
+      "feature": "Receiver_Unique_Ratio",
+      "mean_abs_shap": 0.7146141268728544,
+      "feature_group": "Time-Derived"
+    },
+    {
+      "feature": "Amount_Deviation",
+      "mean_abs_shap": 0.4387043145809251,
+      "feature_group": "Engineered"
+    },
+    {
+      "feature": "Amount_To_Avg_Ratio",
+      "mean_abs_shap": 0.4118102472003941,
+      "feature_group": "Time-Derived"
+    },
+    {
+      "feature": "High_Risk_Receiver",
+      "mean_abs_shap": 0.3911214802231413,
+      "feature_group": "Engineered"
+    },
+    {
+      "feature": "Receiver_Unique_Senders",
+      "mean_abs_shap": 0.30329876536823563,
+      "feature_group": "Engineered"
+    },
+    {
+      "feature": "IP_Location_Mismatch",
+      "mean_abs_shap": 0.21067009298170475,
+      "feature_group": "Raw"
+    }
+  ]
+}

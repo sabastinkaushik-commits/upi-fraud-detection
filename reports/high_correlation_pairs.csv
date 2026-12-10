@@ -1,0 +1,5 @@
+feature_a,feature_b,abs_pearson_r,dropped_redundant
+Device_Type,OS_Type,0.9255,OS_Type
+Transactions_Last_1_Hour,Transaction_Velocity,0.997,Transaction_Velocity
+Amount_Deviation,Amount_To_Avg_Ratio,0.9803,Amount_Deviation
+Is_New_Beneficiary,New_Beneficiary_Amount_Risk,0.9614,Is_New_Beneficiary

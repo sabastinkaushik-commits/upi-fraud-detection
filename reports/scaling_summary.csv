@@ -1,0 +1,5 @@
+feature,unscaled_mean,unscaled_std,standard_scaled_mean,standard_scaled_std,robust_scaled_median,robust_scaled_iqr
+Transaction_Amount,3387.7142,10953.8595,0.0268,1.1143,-0.0115,0.9914
+Log_Transaction_Amount,6.8903,1.2175,-0.0025,1.0191,-0.0126,0.9969
+Amount_Deviation,0.6964,6.1973,-0.0604,0.7731,-0.292,0.8035
+Distance_From_Previous_Transaction,128.1446,387.0027,0.0458,1.0817,0.0673,0.9784

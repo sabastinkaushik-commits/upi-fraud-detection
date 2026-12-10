@@ -1,0 +1,31 @@
+{
+  "total_features": 41,
+  "zero_variance_features": [],
+  "high_correlation_pairs_count": 4,
+  "pca_components_85pct": 21,
+  "pca_components_90pct": 23,
+  "pca_components_95pct": 27,
+  "ablation": [
+    {
+      "feature_set": "All Features (41)",
+      "n_dimensions": 41,
+      "test_pr_auc": 0.9745,
+      "test_roc_auc": 0.9994,
+      "test_f1": 0.9097
+    },
+    {
+      "feature_set": "Selected Top-20 Non-Redundant (MI + Corr Pruned)",
+      "n_dimensions": 20,
+      "test_pr_auc": 0.9755,
+      "test_roc_auc": 0.9993,
+      "test_f1": 0.8657
+    },
+    {
+      "feature_set": "PCA 95% Variance (27 PCs)",
+      "n_dimensions": 27,
+      "test_pr_auc": 0.9654,
+      "test_roc_auc": 0.9993,
+      "test_f1": 0.9016
+    }
+  ]
+}
